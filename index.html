@@ -35,6 +35,21 @@
             line-height: 1.6;
             margin-bottom: 30px;
         }
+        .uca-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        .uca-link:hover {
+            transform: scale(1.03);
+            opacity: 0.9;
+        }
+        .uca-link img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
         .author {
             border-top: 1px solid rgba(255, 255, 255, 0.3);
             padding-top: 20px;
@@ -53,6 +68,12 @@
     <div class="container">
         <h1>Viva el profesor</h1>
         <p>Este proyecto trata sobre el aprendizaje de herramientas informáticas dentro del <strong>Máster en Dirección Turística</strong> de la <strong>Universidad de Cádiz (UCA)</strong>.</p>
+        
+        <!-- Imagen enlazada a la web de la Universidad de Cádiz -->
+        <a href="https://www.uca.es/" target="_blank" rel="noopener noreferrer" class="uca-link" title="Ir a la web de la Universidad de Cádiz">
+            <img src="https://placehold.co/400x150/ffffff/d32f2f?text=Universidad+de+Cadiz+(UCA)" alt="Universidad de Cádiz">
+        </a>
+
         <div class="author">
             <p style="margin: 5px 0;"><strong>Autora:</strong> Emma Ostorero</p>
             <p style="margin: 5px 0;"><strong>Correo electrónico:</strong> <a href="mailto:emma.ostorero@alum.uca.es">emma.ostorero@alum.uca.es</a></p>
